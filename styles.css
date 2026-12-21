@@ -1,6 +1,6 @@
 body{
 /* background-color:#2D3B01;*/ 
-  background-image:url(imgs/wall/citycooler.jpg);
+  background-image:url(imgs/wall/trainstationwinter.png);
   background-size: cover;     
   background-position: center;
   background-repeat: no-repeat;
@@ -74,7 +74,7 @@ a:hover::before {
   font-family: Roboto; 
   overflow-y:scroll;
   background-color:#33322e;
-  background-color: rgba(0, 0, 0, 0.7);
+  background-color: rgba(0, 0, 0, 0.88);
   flex: 1 1 15%;
   max-width: 17%; 
   min-width: 200px; 
@@ -94,7 +94,7 @@ a:hover::before {
 
 .image{ 
   background-color: #33322e;
-  background-color: rgba(0, 0, 0, 0.7);
+  background-color: rgba(0, 0, 0, 0.88);
   padding: 12.5px; 
   position: relative;
   left: -12px;
