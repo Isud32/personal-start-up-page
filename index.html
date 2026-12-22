@@ -67,5 +67,18 @@
     <script src="js/date.js"></script>  
     <script src="js/randoImg.js"></script>
     <script src="js/dontsavescrollcache.js"></script>
+    <script src="js/snowfall.js?v=1.0.0"></script>
+    <script>
+    let snowfall = new Snowfall({
+    count: 100, // number of snowflakes
+    minRadius: 10, // minimum radius of a snowflake in pixels
+    maxRadius: 30, // maximum radius of a snowflake in pixels
+    minSpeed: 2, // minimum speed of a snowflake in pixels per frame
+    maxSpeed: 5, // maximum speed of a snowflake in pixels per frame
+    text: "\u2744", // text for a snowflake (can be any symbol or text)
+    color: "#99ccff", // color of a snowflake in HEX format
+    zIndex: "1000" // z-index for the snowflakes canvas
+    });
+    </script>
     </body>
   </html>
